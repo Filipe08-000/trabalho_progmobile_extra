@@ -45,4 +45,4 @@ Siga o passo a passo abaixo para baixar, configurar e executar o aplicativo:
 Você pode clonar o repositório ou baixar o arquivo ZIP:
 * **Via terminal/git:**
   ```bash
-  git clone [https://github.com/SEU_USUARIO/MinhaListadeCompras.git](https://github.com/SEU_USUARIO/MinhaListadeCompras.git)
+  (https://github.com/SEU_USUARIO/MinhaListadeCompras.git)](https://github.com/Filipe08-000/trabalho_progmobile_extra.git)
