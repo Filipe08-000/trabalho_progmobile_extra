@@ -3,7 +3,7 @@
 Este é um aplicativo Android nativo desenvolvido em **Kotlin** para a matéria de **Programação Web**, sob a orientação do **Professor Paulo Augusto Melo**. O projeto consiste em uma lista de compras inteligente que conta com um sistema completo de gerenciamento de itens e controle de acesso via autenticação de usuários, utilizando o banco de dados local **SQLite**.
 
 ## 👤 Desenvolvedor
-* **Aluno:** Filipe
+* **Aluno:** Filipe Ferreira
 * **Professor Orientador:** Paulo Augusto Melo
 * **Disciplina:** Programação Web
 
